@@ -1,0 +1,50 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-*
+
+# Dependencies
+node_modules/
+vendor/
+bower_components/
+
+# Build files
+dist/
+build/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.cache
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# WordPress (אם תוסיפי בעתיד)
+wp-config.php
+.htaccess
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+
+# Backup files
+*~
+*.orig

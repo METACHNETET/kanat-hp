@@ -1,0 +1,126 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+.hero {
+  width: 1920px;
+  height: 669px;          /* שונה מ-1080px ל-669px */
+  background-image: url("img/rectangle-134.png");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  margin: 0 auto;
+}
+
+/* לוגו בהירו */
+.hero-logo {
+  position: absolute;
+  left: 1581px;
+  top: 263px;
+  width: auto;
+  height: auto;
+  z-index: 3;
+}
+
+/* תמונת services צמודה לצד שמאל באמצע גובה */
+.services-image {
+  position: absolute;
+  width: 203px;
+  height: 472px;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  object-fit: contain;
+}
+
+.hero-title {
+  position: absolute;
+  width: 1003px;
+  height: 133px;
+  left: 697px;
+  top: 331px;           /* עודכן מ-330px ל-331px */
+  
+  font-family: 'Assistant', sans-serif;
+  font-style: normal;
+  font-weight: 700; /* Bold */
+  font-size: 60px;
+  line-height: 60px;
+  letter-spacing: 0; /* 0% */
+  text-align: right; /* ישור לימין */
+  
+  color: #FFFFFF;
+  text-shadow: 0px 0px 40px rgba(0, 0, 0, 0.3);
+  
+  margin: 0;
+  padding: 0;
+  white-space: normal; /* מאפשר שבירת שורות */
+}
+
+/* שורה משנית מתחת לכותרת */
+.hero-subtitle {
+  position: absolute;
+  width: 405px;
+  height: 39px;
+  left: 1290px;
+  top: 476px;
+  
+  font-family: 'Assistant', sans-serif;
+  font-style: normal;
+  font-weight: 600; /* SemiBold */
+  font-size: 30px;
+  line-height: 39px;
+  text-align: right;
+  
+  color: #FFFFFF;
+  text-shadow: 0px 0px 40px rgba(0, 0, 0, 0.3);
+  
+  margin: 0;
+  padding: 0;
+  white-space: nowrap; /* מונע שבירת שורה */
+}
+
+/* כפתור לפרטים נוספים */
+.hero-button {
+  position: absolute;
+  width: 201px;
+  height: 50px;
+  left: 1496px;
+  top: 546px;
+  
+  background-color: #0AB285; /* ירוק */
+  color: #FFFFFF; /* לבן */
+  
+  font-family: 'Assistant', sans-serif;
+  font-style: normal;
+  font-weight: 700; /* Bold */
+  font-size: 20px;
+  line-height: 50px;
+  text-align: center;
+  
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  
+  transition: all 0.3s ease;
+  z-index: 3;
+}
+
+.hero-button:hover {
+  background-color: #09a076;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(10, 178, 133, 0.4);
+}
+
+.hero-button:active {
+  transform: translateY(0);
+}
+
+.hero-button:focus-visible {
+  outline: 3px solid #FFFFFF;
+  outline-offset: 2px;
+}
