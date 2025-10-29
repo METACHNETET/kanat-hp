@@ -1,0 +1,615 @@
+/**
+ * Header CSS - עיצוב תפריט עליון - תואם למקור
+ */
+
+/* ========== Top Menu - רוחב מסך מלא וצמוד לHero ========== */
+.top-menu {
+    width: 100vw; /* רוחב מסך מלא */
+    min-width: 1920px; /* מינימום לעיצוב המקורי */
+    max-width: none;
+    height: 154px;
+    display: block; /* שינוי מ-flex ל-block */
+    position: relative;
+    z-index: 9999;
+    margin: 0;
+    margin-bottom: 0; /* ללא רווח תחתון */
+    padding: 0; /* ללא padding */
+    overflow: visible;
+    background-color: transparent;
+    box-shadow: none;
+    left: 0;
+    right: 0;
+}
+
+/* וידוא שכל הילדים של top-menu גלויים */
+.top-menu * {
+    visibility: visible !important;
+}
+
+.top-menu .group-2,
+.top-menu .group-3,
+.top-menu .img-button,
+.top-menu .vector-button,
+.top-menu .language-selector {
+    display: flex !important;
+}
+
+/* וידוא שהתפריט הראשי גלוי */
+.top-menu .navbar {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.top-menu .text-wrapper-3,
+.top-menu .text-wrapper-4,
+.top-menu .text-wrapper-5,
+.top-menu .text-wrapper-6 {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.top-menu .group {
+    width: 100%;
+    position: relative;
+    background-color: transparent;
+    box-shadow: none;
+    box-sizing: border-box;
+    padding-left: 260px; /* הוזז עוד קצת ימינה כך שהלוגו נכנס יותר */
+    overflow: visible;
+    z-index: 1;
+}
+
+/* אזור כניסה לאיזור אישי - כמו במקור */
+.top-menu .div {
+    position: absolute;
+    top: 0;
+    left: 0; /* הוחזר לקצה המסך כך שהמלבן הירוק צמוד */
+    width: 284px;
+    height: 98px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-sizing: border-box;
+    z-index: 10000;
+    pointer-events: none;
+}
+
+.top-menu .rectangle {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 284px;
+    height: 98px;
+    background-color: #0AB285;
+    z-index: 0;
+}
+
+.top-menu .union {
+    position: relative;
+    width: 36px;
+    height: 36px;
+    pointer-events: none;
+}
+
+.top-menu .text-wrapper {
+    position: relative;
+    z-index: 10001;
+    color: #ffffff !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    display: inline-block;
+    pointer-events: auto;
+    margin: 0;
+    text-align: center;
+    font-family: "Assistant", Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 28px;
+    white-space: nowrap;
+    transform: none;
+}
+
+/* כפתורי פעולה - גלויים כל הזמן */
+.top-menu .group-2 {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    position: absolute;
+    top: 40px; /* מיקום מדויק במקום אחוז */
+    left: 350px; /* מיקום מדויק יותר */
+    z-index: 10001;
+}
+
+.top-menu .img-button,
+.top-menu .vector-button {
+    background-color: rgba(255, 255, 255, 0.1); /* רקע קל לראייה */
+    border: 1px solid rgba(69, 42, 122, 0.2);
+    border-radius: 4px;
+    padding: 8px;
+    outline: none;
+    box-shadow: none;
+    cursor: pointer;
+    display: inline-flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    align-items: center;
+    justify-content: center;
+    pointer-events: auto !important;
+}
+
+.top-menu .img-button:hover,
+.top-menu .vector-button:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.top-menu .img-button img,
+.top-menu .vector-button img {
+    height: 26px;
+    width: auto;
+    object-fit: contain;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* בורר שפה - גלוי כל הזמן */
+.top-menu .group-3 {
+    position: absolute;
+    top: 40px; /* מיקום מדויק יותר */
+    left: 600px; /* מיקום יותר גלוי */
+    width: 120px; /* רוחב יותר גדול */
+    height: 30px;
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    z-index: 10001;
+}
+
+.top-menu .language-selector {
+    background-color: rgba(255, 255, 255, 0.1); /* רקע קל לראייה */
+    border: 1px solid rgba(69, 42, 122, 0.3);
+    border-radius: 6px;
+    padding: 6px 12px;
+    outline: none;
+    box-shadow: none;
+    cursor: pointer;
+    display: inline-flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    pointer-events: auto !important;
+}
+
+.top-menu .language-selector:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.top-menu .text-wrapper-2 {
+    position: relative;
+    font-family: "Assistant", Helvetica;
+    font-weight: 700;
+    color: #452a7a;
+    font-size: 22px;
+    letter-spacing: 0;
+    line-height: normal;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.top-menu .vector-2 {
+    position: relative;
+    width: 13px;
+    height: 8px;
+    margin-top: 2px;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* תפריט המבורגר (למובייל) - רספונסיבי מלא */
+.top-menu .hamburger-button {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 20px;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    flex-direction: column;
+    gap: 4px;
+    z-index: 10003;
+    width: 30px;
+    height: 30px;
+}
+
+.top-menu .hamburger-button::before,
+.top-menu .hamburger-button::after,
+.top-menu .hamburger-button {
+    background-color: #452a7a;
+}
+
+/* קווי המבורגר */
+.top-menu .hamburger-button::before {
+    content: '';
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: #452a7a;
+    transition: 0.3s;
+}
+
+.top-menu .hamburger-button span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: #452a7a;
+    transition: 0.3s;
+    margin: 4px 0;
+}
+
+.top-menu .hamburger-button::after {
+    content: '';
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: #452a7a;
+    transition: 0.3s;
+}
+
+/* אנימציית X כשהתפריט פתוח */
+.top-menu .hamburger-button.active::before {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.top-menu .hamburger-button.active span {
+    opacity: 0;
+}
+
+.top-menu .hamburger-button.active::after {
+    transform: rotate(-45deg) translate(7px, -6px);
+}
+
+/* ניווט ראשי - כמו במקור */
+.top-menu .navbar {
+    position: absolute;
+    top: 34px;
+    left: 65%;          /* שינוי מ-1146px ל-65% */
+    width: auto;        /* שינוי מרוחב קבוע לאוטומטי */
+    height: 27px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 2.5rem;       /* מרווח קבוע בין פריטי התפריט */
+    direction: rtl;
+    white-space: nowrap;
+    overflow: visible;
+}
+
+.top-menu .text-wrapper-3,
+.top-menu .text-wrapper-4,
+.top-menu .text-wrapper-5,
+.top-menu .text-wrapper-6 {
+    display: block;              /* כל פריט הוא ילד ישיר של אותו הורה */
+    font-family: "Assistant", Helvetica;
+    font-weight: 700;
+    color: #452a7a;
+    font-size: 21px;
+    line-height: 27px;           /* יישור לבייסליין משותף */
+    direction: rtl;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.top-menu .text-wrapper-3:hover,
+.top-menu .text-wrapper-4:hover,
+.top-menu .text-wrapper-5:hover,
+.top-menu .text-wrapper-6:hover {
+    color: #0AB285;
+}
+
+.top-menu .text-wrapper-6 {
+    color: #452a7a;
+}
+
+/* לוגו - כמו במקור - גלוי תמיד */
+.top-menu .image-link {
+    position: absolute;
+    top: 15px;
+    left: 85%;         /* חזרה ל-85% כמו שהיה */
+    width: 122px;
+    height: 71px;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    z-index: 10002;
+    transition: transform 0.3s ease;
+}
+
+.top-menu .image-link:hover {
+    transform: scale(1.05);
+}
+
+.top-menu .image-link .image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* קו תחתון - רוחב מסך מלא */
+.bottom-line {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100vw; /* רוחב מסך מלא */
+    min-width: 1920px; /* מינימום לעיצוב המקורי */
+    height: 56px;
+    object-fit: cover;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    pointer-events: none;
+    z-index: 1000;
+    margin-bottom: 0;
+}
+
+/* גיבוי CSS - אם התמונה לא נטענת, נציג קו סגול */
+.bottom-line::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #452a7a 0%, #6c4ba6 50%, #452a7a 100%);
+    display: block;
+}
+
+/* הקו הדקיק הוסר */
+
+/* וידוא שהקו מוצג גם בהתאמה למסכים גדולים */
+@media (min-width: 1920px) {
+    .bottom-line {
+        width: 100vw;
+        min-width: 100vw;
+        max-width: none;
+    }
+}
+
+/* ========== Responsive Design ========== */
+/* שמירה על העיצוב המקורי ברזולוציות גדולות */
+
+/* Desktop מלא - רוחב מסך מלא */
+@media (min-width: 1920px) {
+    .top-menu {
+        width: 100vw;
+        min-width: 1920px;
+        max-width: none;
+    }
+    
+    .bottom-line {
+        width: 100vw;
+        min-width: 1920px;
+    }
+}
+
+/* מסכים קטנים יותר - התאמה פרופורציונלית */
+@media (max-width: 1919px) and (min-width: 1200px) {
+    .top-menu .navbar {
+        left: 60%; /* מעט פחות מ-65% למסכים קטנים יותר */
+        gap: 2rem; /* מעט פחות מרווח */
+    }
+    
+    .top-menu .image-link {
+        left: 80%; /* חזרה למקור */
+    }
+}
+
+/* Tablet - רספונסיביות מלאה */
+@media (max-width: 1199px) and (min-width: 768px) {
+    .top-menu {
+        height: 100px;
+        padding: 0 15px;
+    }
+    
+    .top-menu .div {
+        width: 200px;
+        height: 70px;
+        left: 20px;
+    }
+    
+    .top-menu .rectangle {
+        width: 200px;
+        height: 70px;
+    }
+    
+    .top-menu .text-wrapper {
+        font-size: 16px;
+    }
+    
+    .top-menu .group-2 {
+        top: 35px;
+        left: 240px;
+        gap: 15px;
+    }
+    
+    .top-menu .group-3 {
+        top: 35px;
+        left: 400px;
+    }
+    
+    .top-menu .navbar {
+        top: 25px;
+        right: 140px;
+        left: auto;
+        gap: 1.2rem;
+    }
+    
+    .top-menu .text-wrapper-3,
+    .top-menu .text-wrapper-4,
+    .top-menu .text-wrapper-5,
+    .top-menu .text-wrapper-6 {
+        font-size: 16px;
+    }
+    
+    .top-menu .image-link {
+        right: 20px;
+        left: auto;
+        top: 15px;
+        width: 90px;
+        height: 55px;
+    }
+    
+    .bottom-line {
+        height: 35px;
+    }
+}
+
+/* Mobile - רספונסיביות מלאה */
+@media (max-width: 767px) {
+    .top-menu {
+        height: 70px;
+        padding: 0 10px;
+        position: relative;
+    }
+    
+    .top-menu .div {
+        width: 150px;
+        height: 50px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    
+    .top-menu .rectangle {
+        width: 150px;
+        height: 50px;
+    }
+    
+    .top-menu .text-wrapper {
+        font-size: 12px;
+        white-space: nowrap;
+        overflow: hidden;
+    }
+    
+    .top-menu .group-2 {
+        display: none !important; /* מסתיר כפתורים במובייל */
+    }
+    
+    .top-menu .group-3 {
+        display: none !important; /* מסתיר בורר שפה במובייל */
+    }
+    
+    /* תפריט המבורגר גלוי במובייל */
+    .top-menu .hamburger-button {
+        display: flex !important;
+    }
+    
+    /* תפריט נייד - מוסתר כברירת מחדל */
+    .top-menu .navbar {
+        display: none;
+        position: fixed;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(10px);
+        flex-direction: column;
+        padding: 20px 0;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        z-index: 10000;
+        gap: 15px;
+        align-items: center;
+        border-bottom: 3px solid #452a7a;
+    }
+    
+    /* תפריט נייד כשפתוח */
+    .top-menu .navbar.mobile-open {
+        display: flex !important;
+    }
+    
+    .top-menu .text-wrapper-3,
+    .top-menu .text-wrapper-4,
+    .top-menu .text-wrapper-5,
+    .top-menu .text-wrapper-6 {
+        font-size: 18px;
+        padding: 15px 20px;
+        width: 80%;
+        text-align: center;
+        border-bottom: 1px solid rgba(69, 42, 122, 0.2);
+        transition: all 0.3s ease;
+    }
+    
+    .top-menu .text-wrapper-3:hover,
+    .top-menu .text-wrapper-4:hover,
+    .top-menu .text-wrapper-5:hover,
+    .top-menu .text-wrapper-6:hover {
+        background-color: rgba(69, 42, 122, 0.1);
+        transform: translateY(-2px);
+    }
+    
+    .top-menu .image-link {
+        right: 20px;
+        left: auto;
+        top: 10px;
+        width: 60px;
+        height: 40px;
+    }
+    
+    .bottom-line {
+        height: 15px;
+    }
+}
+
+/* ========== Animation Enhancement ========== */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.top-menu .navbar {
+    animation: slideDown 0.3s ease;
+}
+
+/* ========== Focus States ========== */
+.top-menu button:focus,
+.top-menu a:focus {
+    outline: 2px solid var(--green, #0AB285);
+    outline-offset: 2px;
+}
+
+/* ========== High Contrast Support ========== */
+@media (prefers-contrast: high) {
+    .top-menu {
+        border-bottom: 2px solid #000;
+    }
+    
+    .top-menu .navbar a {
+        border: 1px solid transparent;
+    }
+    
+    .top-menu .navbar a:hover {
+        border-color: var(--green, #0AB285);
+    }
+}

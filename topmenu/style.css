@@ -1,0 +1,194 @@
+.top-menu button,
+.top-menu .img-button,
+.top-menu .vector-button,
+.top-menu .language-selector {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  box-shadow: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.top-menu button:hover,
+.top-menu .img-button:hover,
+.top-menu .vector-button:hover,
+.top-menu .language-selector:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.top-menu {
+  width: 100%; /* נפרס על כל המסך */
+  max-width: none;
+  height: 154px;
+  display: flex;
+  position: relative;
+  z-index: 9999;
+  margin: 0;
+  overflow: visible;
+}
+
+.top-menu .group {
+  width: 100%;
+  position: relative;
+  background-color: transparent;
+  box-shadow: none;
+  box-sizing: border-box;
+  padding-left: 260px; /* הוזז עוד קצת ימינה כך שהלוגו נכנס יותר */
+  overflow: visible;
+  z-index: 1;
+}
+
+.top-menu .div {
+  position: absolute;
+  top: 0;
+  left: 0; /* הוחזר לקצה המסך כך שהמלבן הירוק צמוד */
+  width: 284px;
+  height: 98px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-sizing: border-box;
+  z-index: 10000;
+  pointer-events: none;
+}
+
+.top-menu .rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 284px;
+  height: 98px;
+  background-color: var(--green);
+  z-index: 0;
+}
+
+.top-menu .union {
+  position: relative;
+  width: 36px;
+  height: 36px;
+  pointer-events: none;
+}
+
+.top-menu .text-wrapper {
+  position: relative;
+  z-index: 10001;
+  color: #ffffff !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  display: inline-block;
+  pointer-events: auto;
+  margin: 0;
+  text-align: center;
+  font-family: "Assistant-Bold", Helvetica, sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 28px;
+  white-space: nowrap;
+  transform: none;
+}
+
+.top-menu .group-2 {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  position: absolute;
+  top: 26%;
+  left: 18%; /* הוזז עוד קצת שמאלה בהתאמה */
+}
+
+.top-menu .img-button img,
+.top-menu .vector-button img {
+  height: 26px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+  vertical-align: middle;
+}
+
+.top-menu .group-3 {
+  position: absolute;
+  top: 6px;
+  left: 179px;
+  width: 92px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.top-menu .text-wrapper-2 {
+  position: relative;
+  font-family: "Assistant-Bold", Helvetica;
+  font-weight: 700;
+  color: #452a7a;
+  font-size: 22px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.top-menu .vector-2 {
+  position: relative;
+  width: 13px;
+  height: 8px;
+  margin-top: 2px;
+}
+
+.top-menu .navbar {
+  position: absolute;
+  top: 34px;
+  left: 65%;          /* שינוי מ-1146px ל-65% */
+  width: auto;        /* שינוי מרוחב קבוע לאוטומטי */
+  height: 27px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 2.5rem;       /* מרווח קבוע בין פריטי התפריט */
+  direction: rtl;
+  white-space: nowrap;
+  overflow: visible;
+}
+
+.top-menu .text-wrapper-3,
+.top-menu .text-wrapper-4,
+.top-menu .text-wrapper-5,
+.top-menu .text-wrapper-6 {
+  display: block;              /* כל פריט הוא ילד ישיר של אותו הורה */
+  font-family: "Assistant-Bold", Helvetica;
+  font-weight: 700;
+  color: #452a7a;
+  font-size: 21px;
+  line-height: 27px;           /* יישור לבייסליין משותף */
+  direction: rtl;
+  text-decoration: none;
+}
+
+.top-menu .text-wrapper-6 {
+  color: var(--purple);
+}
+
+.top-menu .image-link {
+  position: absolute;
+  top: 15px;
+  left: 85%;         /* שינוי מ-1700px ל-85% */
+  width: 122px;
+  height: 71px;
+  display: block;
+}
+
+.bottom-line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 56px;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+  z-index: 1;
+}

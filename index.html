@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="קנאת - קרן לביטוח נזקי טבע וחקלאות - הגן על העסק שלך עם ביטוח של קנאת" />
+    <meta name="keywords" content="ביטוח חקלאי, נזקי טבע, קנאת, ביטוח" />
+    <meta name="author" content="קנאת - קרן לביטוח נזקי טבע וחקלאות" />
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="קנאת - קרן לביטוח נזקי טבע וחקלאות" />
+    <meta property="og:description" content="הגן על העסק שלך עם ביטוח של קנאת" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="http://localhost:8000" />
+    
+    <title>קנאת - קרן לביטוח נזקי טבע וחקלאות</title>
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="assests/css/main.css" />
+    <link rel="stylesheet" href="assests/css/header.css" />
+    <link rel="stylesheet" href="assests/css/hero.css" />
+    <link rel="stylesheet" href="topmenu/globals.css" />
+    <link rel="stylesheet" href="topmenu/styleguide.css" />
+    <link rel="stylesheet" href="topmenu/style.css" />
+    <link rel="stylesheet" href="hero/hero.css" />
+    
+    <!-- Google Fonts - Assistant -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="hero/img/logo.png" />
+    
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Assistant', sans-serif;
+            background-color: #ffffff;
+        }
+        
+        .main-container {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            overflow-x: auto;
+        }
+        
+        .content-wrapper {
+            flex: 1;
+            margin: 0;
+            padding: 0;
+        }
+        
+        /* Integration Styles */
+        .top-menu {
+            position: relative;
+            z-index: 10;
+            margin-bottom: 0 !important;
+        }
+        
+        .hero {
+            /* הורד את ההגבלה כדי לאפשר לCSS הנפרד לעבוד */
+            transform: translateY(0);
+        }
+        
+        /* וידוא שאין רווח בין Header ל-Hero */
+        .content-wrapper {
+            margin-top: 0 !important;
+            padding-top: 0 !important;
+        }
+        
+        /* רוחב מסך מלא */
+        body {
+            overflow-x: auto;
+            width: 100vw;
+        }
+        
+        /* התאמה לרוחב מסך מלא */
+        .hero, .top-menu {
+            width: 100vw !important;
+            min-width: 1920px;
+        }
+        
+        /* Demo Notice */
+        .demo-notice {
+            background: linear-gradient(135deg, #0AB285, #089171);
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-weight: 600;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <!-- Demo Notice -->
+        <div class="demo-notice">
+            🚀 גרסת הדגמה - לשימוש מלא נדרש שרת PHP
+        </div>
+        
+        <!-- תפריט עליון -->
+        <header class="top-menu" role="banner">
+            <div class="group">
+                <div class="div">
+                    <div class="rectangle" aria-hidden="true"></div>
+                    <img class="union" src="topmenu/img/union.png" alt="" aria-hidden="true" />
+                    <span class="text-wrapper">כניסה לאיזור אישי</span>
+                </div>
+                <div class="group-2">
+                    <button class="img-button" aria-label="חיפוש" type="button">
+                        <img class="image" src="topmenu/img/image.png" alt="" />
+                    </button>
+                    <button class="vector-button" aria-label="התראות" type="button">
+                        <img class="vector-icon" src="topmenu/img/Vector.png" alt="" />
+                    </button>
+                    <div class="group-3">
+                        <button class="language-selector" aria-label="בחר שפה" type="button">
+                            <span class="text-wrapper-2">English</span>
+                            <img class="vector-2" src="topmenu/img/arrow.png" alt="" aria-hidden="true" />
+                        </button>
+                    </div>
+                </div>
+                <button class="hamburger-button" aria-label="תפריט ראשי" type="button">
+                    <span></span>
+                </button>
+                <nav class="navbar" aria-label="תפריט ראשי">
+                    <a href="#customer-service" class="text-wrapper-3">שירות לקוחות</a>
+                    <a href="#whats-new" class="text-wrapper-4">מה חדש?</a>
+                    <a href="#about" class="text-wrapper-5">אודות</a>
+                    <a href="#insurance-branches" class="text-wrapper-6">ענפי ביטוח</a>
+                </nav>        
+                <a href="#home" class="image-link" aria-label="דף הבית">
+                    <img class="image" src="topmenu/img/image-1.png" alt="לוגו" />
+                </a>
+            </div>
+            <img class="bottom-line" src="topmenu/img/line.png" alt="" aria-hidden="true" />
+        </header>
+        <div class="content-wrapper">
+            <!-- Hero Section -->
+            <section class="hero">
+                <!-- תמונת services צמודה לצד שמאל באמצע -->
+                <img class="services-image" src="hero/img/servises.png" alt="" aria-hidden="true" />
+                
+                <!-- לוגו בהירו -->
+                <img class="hero-logo" src="hero/img/logo.png" alt="לוגו קנאת" />
+                
+                <!-- כותרת ראשית -->
+                <h1 class="hero-title">
+                    קנט - קרן לביטוח נזקי טבע וחקלאות<br>
+                    כי לטבע חוקים משלו
+                </h1>
+                
+                <!-- כותרת משנית -->
+                <p class="hero-subtitle">הגן על העסק שלך עם ביטוח של קנט</p>
+                
+                <!-- כפתור קריאה לפעולה -->
+                <button class="hero-button" type="button" aria-label="לפרטים נוספים על שירותי הביטוח">
+                    לפרטים נוספים
+                </button>
+            </section>
+            
+            <!-- תוכן נוסף יבוא כאן -->
+            <main id="main-content" role="main">
+                <!-- כאן ניתן להוסיף סקציות נוספות של האתר -->
+            </main>
+        </div>
+        
+        <!-- Footer -->
+        <footer class="site-footer" role="contentinfo">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>קנאת - קרן לביטוח נזקי טבע וחקלאות</h3>
+                    <p>כי לטבע חוקים משלו</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>קישורים מהירים</h4>
+                    <ul>
+                        <li><a href="#insurance-branches">ענפי ביטוח</a></li>
+                        <li><a href="#about">אודות</a></li>
+                        <li><a href="#whats-new">מה חדש?</a></li>
+                        <li><a href="#customer-service">שירות לקוחות</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>יצירת קשר</h4>
+                    <p>טלפון: 1-800-KANAT</p>
+                    <p>אימייל: info@kanat.co.il</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 קנאת - כל הזכויות שמורות</p>
+                <p>פותח על ידי: <a href="mailto:D0527181611@GMAIL.COM">דבורה זילברשטיין</a></p>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- JavaScript -->
+    <script src="assests/js/main.js"></script>
+</body>
+</html>
